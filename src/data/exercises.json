@@ -4109,5 +4109,653 @@
     "skill": "conjugation",
     "type": "conjugate",
     "itemId": "v_shuurisuru"
+  },
+  {
+    "id": "q224",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "とおもう",
+    "prompt": "「あしたは [雨|あめ]が ＿＿と [思|おも]います。」 (creo que mañana llueve)",
+    "options": [
+      "[降|ふ]ります",
+      "[降|ふ]る",
+      "[降|ふ]って",
+      "[降|ふ]りました"
+    ],
+    "correct": 1,
+    "exp": "Antes de と おもいます va la forma informal: ふる."
+  },
+  {
+    "id": "q225",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "とおもう",
+    "prompt": "「この レストランは ＿＿と [思|おも]います。」 (creo que no es caro)",
+    "options": [
+      "[高|たか]くないです",
+      "[高|たか]い じゃない",
+      "[高|たか]くない",
+      "[高|たか]くなかった"
+    ],
+    "correct": 2,
+    "exp": "El negativo va antes de と: たかくない と おもいます."
+  },
+  {
+    "id": "q226",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "とおもう",
+    "prompt": "「[田中|たなか]さんは もう [帰|かえ]った＿＿。」 (creo que ya se fue)",
+    "options": [
+      "とおもいます",
+      "といいます",
+      "でしょうか",
+      "ことがあります"
+    ],
+    "correct": 0,
+    "exp": "Opinión: informal + と おもいます."
+  },
+  {
+    "id": "q227",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "とおもう",
+    "prompt": "「あの [人|ひと]は [先生|せんせい]＿＿と [思|おも]います。」",
+    "options": [
+      "です",
+      "だ",
+      "な",
+      "の"
+    ],
+    "correct": 1,
+    "exp": "Con sustantivo / adj. な en presente se pone だ antes de と: せんせいだ と おもいます."
+  },
+  {
+    "id": "q228",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "といいます",
+    "prompt": "「[日本|にほん]では [食|た]べる [前|まえ]に「いただきます」＿＿。」",
+    "options": [
+      "とおもいます",
+      "といいます",
+      "でしょう",
+      "がいいです"
+    ],
+    "correct": 1,
+    "exp": "Cómo se dice algo: 「frase」 + と いいます."
+  },
+  {
+    "id": "q229",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "citas",
+    "prompt": "「[兄|あに]は しけんは かんたん＿＿と [言|い]いました。」 (dijo que fue fácil)",
+    "options": [
+      "でした",
+      "だった",
+      "な",
+      "かった"
+    ],
+    "correct": 1,
+    "exp": "Cita indirecta: informal + と いいました. かんたんでした → かんたんだった."
+  },
+  {
+    "id": "q230",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "citas",
+    "prompt": "「[先生|せんせい]は「しゅくだいを [出|だ]してください」＿＿。」",
+    "options": [
+      "といいました",
+      "とおもいました",
+      "でしょう",
+      "ないと"
+    ],
+    "correct": 0,
+    "exp": "Cita textual: 「…」と いいました."
+  },
+  {
+    "id": "q231",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "でしょう",
+    "prompt": "「[昨日|きのう]の パーティーに [来|き]た＿＿？」 (viniste, ¿no?)",
+    "options": [
+      "でしょう",
+      "だでしょう",
+      "ですでしょう",
+      "といいます"
+    ],
+    "correct": 0,
+    "exp": "Confirmar: informal + でしょう？"
+  },
+  {
+    "id": "q232",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "でしょう",
+    "prompt": "「しけんは らいしゅう＿＿？」 (es la semana que viene, ¿no?)",
+    "options": [
+      "だでしょう",
+      "でしょう",
+      "なでしょう",
+      "のでしょう"
+    ],
+    "correct": 1,
+    "exp": "Con sustantivo / adj. な, でしょう va sin だ."
+  },
+  {
+    "id": "q233",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "あります (eventos)",
+    "prompt": "「あした とうきょうドーム＿＿ ライブが あります。」",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+    ],
+    "correct": 2,
+    "exp": "Eventos: lugar で 〜が あります (tiene lugar)."
+  },
+  {
+    "id": "q234",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "で (ocasión)",
+    "prompt": "「かいぎ＿＿ けいたいが なった。」 (sonó en la reunión)",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "correct": 0,
+    "exp": "で marca la ocasión o ámbito: かいぎで."
+  },
+  {
+    "id": "q235",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "でも",
+    "prompt": "「コーヒー＿＿ いかがですか。」 (¿un café o algo?)",
+    "options": [
+      "も",
+      "でも",
+      "だけ",
+      "しか"
+    ],
+    "correct": 1,
+    "exp": "Sust. + でも = «algo como…», para sugerir sin especificar."
+  },
+  {
+    "id": "q236",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "mc",
+    "topic": "ないと",
+    "prompt": "「もう 10[時|じ]！ ＿＿！」 (¡tengo que apurarme!)",
+    "options": [
+      "いそいで",
+      "いそがないと",
+      "いそぐと",
+      "いそいだ"
+    ],
+    "correct": 1,
+    "exp": "Informal de 〜なければいけません: V.ない + と."
+  },
+  {
+    "id": "q237",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "type",
+    "topic": "とおもう",
+    "cue": "かれは [来|き]ません。",
+    "prompt": "Agregá とおもいます (creo que no viene):",
+    "answers": [
+      "かれはこないとおもいます",
+      "彼はこないとおもいます",
+      "かれは来ないとおもいます",
+      "かれはこないと思います",
+      "かれは来ないと思います"
+    ],
+    "exp": "こない + と おもいます. Lo de antes de と va en informal."
+  },
+  {
+    "id": "q238",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "type",
+    "topic": "とおもう",
+    "cue": "あの [映画|えいが]は おもしろかったです。",
+    "prompt": "Agregá とおもいます:",
+    "answers": [
+      "あのえいがはおもしろかったとおもいます",
+      "あの映画はおもしろかったとおもいます",
+      "あの映画はおもしろかったと思います",
+      "あのえいがはおもしろかったと思います"
+    ],
+    "exp": "Adj. い: se saca です → おもしろかった と おもいます."
+  },
+  {
+    "id": "q239",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "type",
+    "topic": "citas",
+    "cue": "[母|はは]:「はやく [寝|ね]なさい」",
+    "prompt": "Reportalo (mamá dijo que…) con といいました:",
+    "answers": [
+      "はははやくねなさいといいました",
+      "母ははやくねなさいといいました",
+      "母ははやく寝なさいといいました",
+      "はははやくねなさいと言いました",
+      "母ははやく寝なさいと言いました"
+    ],
+    "exp": "Cita textual: frase + と いいました."
+  },
+  {
+    "id": "q240",
+    "skill": "grammar",
+    "chapter": 21,
+    "type": "type",
+    "topic": "ないと",
+    "cue": "しゅくだいを しなければなりません。",
+    "prompt": "Decilo en informal con ないと:",
+    "answers": [
+      "しゅくだいをしないと",
+      "しゅくだいしないと",
+      "宿題をしないと",
+      "宿題しないと"
+    ],
+    "exp": "しなければなりません → しないと."
+  },
+  {
+    "id": "q241",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[思|おも]う",
+    "options": [
+      "decir",
+      "pensar / creer",
+      "recordar",
+      "olvidar"
+    ],
+    "correct": 1,
+    "exp": "おもう = pensar / creer.",
+    "itemId": "v_omou"
+  },
+  {
+    "id": "q242",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[言|い]う",
+    "options": [
+      "hablar",
+      "escuchar",
+      "decir",
+      "preguntar"
+    ],
+    "correct": 2,
+    "exp": "いう = decir.",
+    "itemId": "v_iu"
+  },
+  {
+    "id": "q243",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[勝|か]つ",
+    "options": [
+      "ganar",
+      "perder (un partido)",
+      "jugar",
+      "pagar"
+    ],
+    "correct": 0,
+    "exp": "かつ = ganar.",
+    "itemId": "v_katsu"
+  },
+  {
+    "id": "q244",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[負|ま]ける",
+    "options": [
+      "ganar",
+      "romper",
+      "perder (un partido)",
+      "terminar"
+    ],
+    "correct": 2,
+    "exp": "まける = perder (un partido).",
+    "itemId": "v_makeru"
+  },
+  {
+    "id": "q245",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[足|た]りる",
+    "options": [
+      "sobrar",
+      "alcanzar / ser suficiente",
+      "faltar tiempo",
+      "agregar"
+    ],
+    "correct": 1,
+    "exp": "たりる = alcanzar / ser suficiente.",
+    "itemId": "v_tariru"
+  },
+  {
+    "id": "q246",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[不便|ふべん]",
+    "options": [
+      "cómodo / práctico",
+      "aburrido",
+      "incómodo / poco práctico",
+      "peligroso"
+    ],
+    "correct": 2,
+    "exp": "ふべん = incómodo / poco práctico.",
+    "itemId": "na_fuben"
+  },
+  {
+    "id": "q247",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[無駄|むだ]",
+    "options": [
+      "inútil / desperdicio",
+      "importante / preciado",
+      "imposible / demasiado",
+      "gratis"
+    ],
+    "correct": 0,
+    "exp": "むだ = inútil / desperdicio.",
+    "itemId": "na_muda"
+  },
+  {
+    "id": "q248",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[同|おな]じ",
+    "options": [
+      "distinto",
+      "igual / el mismo",
+      "parecido a un amigo",
+      "famoso"
+    ],
+    "correct": 1,
+    "exp": "おなじ = igual / el mismo.",
+    "itemId": "na_onaji"
+  },
+  {
+    "id": "q249",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[役|やく]にたつ",
+    "options": [
+      "ser útil",
+      "ponerse de pie",
+      "hacer de actor",
+      "ser famoso"
+    ],
+    "correct": 0,
+    "exp": "やくにたつ = ser útil.",
+    "itemId": "p_yakunitatsu"
+  },
+  {
+    "id": "q250",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[首相|しゅしょう]",
+    "options": [
+      "presidente (de un país)",
+      "primer ministro",
+      "político",
+      "jefe de la empresa"
+    ],
+    "correct": 1,
+    "exp": "しゅしょう = primer ministro.",
+    "itemId": "n_shushou"
+  },
+  {
+    "id": "q251",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[大統領|だいとうりょう]",
+    "options": [
+      "primer ministro",
+      "rey",
+      "presidente (de un país)",
+      "gobernador"
+    ],
+    "correct": 2,
+    "exp": "だいとうりょう = presidente (de un país).",
+    "itemId": "n_daitouryou"
+  },
+  {
+    "id": "q252",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "ニュース",
+    "options": [
+      "noticias",
+      "diario",
+      "televisión",
+      "revista"
+    ],
+    "correct": 0,
+    "exp": "ニュース = noticias.",
+    "itemId": "n_nyuusu"
+  },
+  {
+    "id": "q253",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[試合|しあい]",
+    "options": [
+      "práctica",
+      "partido (deportivo)",
+      "examen",
+      "carrera"
+    ],
+    "correct": 1,
+    "exp": "しあい = partido (deportivo).",
+    "itemId": "n_shiai"
+  },
+  {
+    "id": "q254",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "スピーチ",
+    "options": [
+      "discurso",
+      "reunión",
+      "deporte",
+      "velocidad"
+    ],
+    "correct": 0,
+    "exp": "スピーチ = discurso.",
+    "itemId": "n_supiichi"
+  },
+  {
+    "id": "q255",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[政治|せいじ]",
+    "options": [
+      "economía",
+      "historia",
+      "política",
+      "opinión"
+    ],
+    "correct": 2,
+    "exp": "せいじ = política.",
+    "itemId": "n_seiji"
+  },
+  {
+    "id": "q256",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[政治家|せいじか]",
+    "options": [
+      "político",
+      "periodista",
+      "abogado",
+      "presidente (de un país)"
+    ],
+    "correct": 0,
+    "exp": "せいじか = político.",
+    "itemId": "n_seijika"
+  },
+  {
+    "id": "q257",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "アルバイト",
+    "options": [
+      "trabajo de medio tiempo",
+      "vacaciones",
+      "oficinista",
+      "beca"
+    ],
+    "correct": 0,
+    "exp": "アルバイト = trabajo de medio tiempo.",
+    "itemId": "n_arubaito"
+  },
+  {
+    "id": "q258",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "デザイン",
+    "options": [
+      "dibujo",
+      "diseño",
+      "color",
+      "ropa"
+    ],
+    "correct": 1,
+    "exp": "デザイン = diseño.",
+    "itemId": "n_dezain"
+  },
+  {
+    "id": "q259",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[意見|いけん]",
+    "options": [
+      "opinión",
+      "idea fija",
+      "pregunta",
+      "respuesta"
+    ],
+    "correct": 0,
+    "exp": "いけん = opinión.",
+    "itemId": "n_iken"
+  },
+  {
+    "id": "q260",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[話|はなし]",
+    "options": [
+      "canción",
+      "charla / historia",
+      "palabra",
+      "carta"
+    ],
+    "correct": 1,
+    "exp": "はなし = charla / historia.",
+    "itemId": "n_hanashi"
+  },
+  {
+    "id": "q261",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "[交通|こうつう]",
+    "options": [
+      "tránsito / transporte",
+      "semáforo",
+      "accidente",
+      "viaje"
+    ],
+    "correct": 0,
+    "exp": "こうつう = tránsito / transporte.",
+    "itemId": "n_koutsuu"
+  },
+  {
+    "id": "q262",
+    "skill": "vocab",
+    "type": "mc",
+    "chapter": 21,
+    "topic": "vocabulario",
+    "prompt": "ラッシュ",
+    "options": [
+      "hora pico",
+      "carrera",
+      "apuro",
+      "atajo"
+    ],
+    "correct": 0,
+    "exp": "ラッシュ = hora pico.",
+    "itemId": "n_rasshu"
   }
 ]

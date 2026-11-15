@@ -4,8 +4,8 @@ import type { Exercise } from '../lib/types';
 import QuizRunner, { shuffleArr } from './QuizRunner';
 import { Chip, Label } from './Chip';
 
-// Filters = the lessons, in order. A chapter lesson bundles its grammar + vocab;
-// the conjugación lesson holds the generated conjugate exercises.
+// Filters = the lessons, in order. Each chapter lesson bundles its grammar + vocab;
+// verb conjugation lives on its own page (/verbos).
 const LESSONS = lessonsInOrder();
 
 export default function Quiz() {
@@ -52,7 +52,7 @@ export default function Quiz() {
           Configurá tu repaso
         </span>
         <p className="mt-1 text-sm opacity-70">
-          Gramática, vocabulario y conjugación. Corrección al instante con explicación.
+          Gramática y vocabulario por capítulo. Corrección al instante con explicación.
         </p>
 
         <Label>Qué practicar</Label>

@@ -1387,5 +1387,198 @@
     "okuri": "ビザ",
     "kana": "ビザ",
     "meaning": "visa"
+  },
+  {
+    "id": "v_omou",
+    "kind": "verb",
+    "kanji": "思",
+    "furi": "おも",
+    "okuri": "う",
+    "kana": "おもう",
+    "meaning": "pensar / creer",
+    "group": 1
+  },
+  {
+    "id": "v_iu",
+    "kind": "verb",
+    "kanji": "言",
+    "furi": "い",
+    "okuri": "う",
+    "kana": "いう",
+    "meaning": "decir",
+    "group": 1
+  },
+  {
+    "id": "v_katsu",
+    "kind": "verb",
+    "kanji": "勝",
+    "furi": "か",
+    "okuri": "つ",
+    "kana": "かつ",
+    "meaning": "ganar",
+    "group": 1
+  },
+  {
+    "id": "v_makeru",
+    "kind": "verb",
+    "kanji": "負",
+    "furi": "ま",
+    "okuri": "ける",
+    "kana": "まける",
+    "meaning": "perder (un partido)",
+    "group": 2
+  },
+  {
+    "id": "v_tariru",
+    "kind": "verb",
+    "kanji": "足",
+    "furi": "た",
+    "okuri": "りる",
+    "kana": "たりる",
+    "meaning": "alcanzar / ser suficiente",
+    "group": 2
+  },
+  {
+    "id": "na_fuben",
+    "kind": "adj_na",
+    "kanji": "不便",
+    "furi": "ふべん",
+    "okuri": "",
+    "kana": "ふべん",
+    "meaning": "incómodo / poco práctico"
+  },
+  {
+    "id": "na_muda",
+    "kind": "adj_na",
+    "kanji": "無駄",
+    "furi": "むだ",
+    "okuri": "",
+    "kana": "むだ",
+    "meaning": "inútil / desperdicio"
+  },
+  {
+    "id": "na_onaji",
+    "kind": "adj_na",
+    "kanji": "同",
+    "furi": "おな",
+    "okuri": "じ",
+    "kana": "おなじ",
+    "meaning": "igual / el mismo"
+  },
+  {
+    "id": "p_yakunitatsu",
+    "kind": "phrase",
+    "kanji": "役",
+    "furi": "やく",
+    "okuri": "にたつ",
+    "kana": "やくにたつ",
+    "meaning": "ser útil"
+  },
+  {
+    "id": "n_shushou",
+    "kind": "noun",
+    "kanji": "首相",
+    "furi": "しゅしょう",
+    "okuri": "",
+    "kana": "しゅしょう",
+    "meaning": "primer ministro"
+  },
+  {
+    "id": "n_daitouryou",
+    "kind": "noun",
+    "kanji": "大統領",
+    "furi": "だいとうりょう",
+    "okuri": "",
+    "kana": "だいとうりょう",
+    "meaning": "presidente (de un país)"
+  },
+  {
+    "id": "n_nyuusu",
+    "kind": "noun",
+    "okuri": "ニュース",
+    "kana": "ニュース",
+    "meaning": "noticias"
+  },
+  {
+    "id": "n_shiai",
+    "kind": "noun",
+    "kanji": "試合",
+    "furi": "しあい",
+    "okuri": "",
+    "kana": "しあい",
+    "meaning": "partido (deportivo)"
+  },
+  {
+    "id": "n_supiichi",
+    "kind": "noun",
+    "okuri": "スピーチ",
+    "kana": "スピーチ",
+    "meaning": "discurso"
+  },
+  {
+    "id": "n_seiji",
+    "kind": "noun",
+    "kanji": "政治",
+    "furi": "せいじ",
+    "okuri": "",
+    "kana": "せいじ",
+    "meaning": "política"
+  },
+  {
+    "id": "n_seijika",
+    "kind": "noun",
+    "kanji": "政治家",
+    "furi": "せいじか",
+    "okuri": "",
+    "kana": "せいじか",
+    "meaning": "político"
+  },
+  {
+    "id": "n_arubaito",
+    "kind": "noun",
+    "okuri": "アルバイト",
+    "kana": "アルバイト",
+    "meaning": "trabajo de medio tiempo"
+  },
+  {
+    "id": "n_dezain",
+    "kind": "noun",
+    "okuri": "デザイン",
+    "kana": "デザイン",
+    "meaning": "diseño"
+  },
+  {
+    "id": "n_iken",
+    "kind": "noun",
+    "kanji": "意見",
+    "furi": "いけん",
+    "okuri": "",
+    "kana": "いけん",
+    "meaning": "opinión"
+  },
+  {
+    "id": "n_hanashi",
+    "kind": "noun",
+    "kanji": "話",
+    "furi": "はなし",
+    "okuri": "",
+    "kana": "はなし",
+    "meaning": "charla / historia"
+  },
+  {
+    "id": "n_koutsuu",
+    "kind": "noun",
+    "kanji": "交通",
+    "furi": "こうつう",
+    "okuri": "",
+    "kana": "こうつう",
+    "meaning": "tránsito / transporte"
+  },
+  {
+    "id": "n_rasshu",
+    "kind": "noun",
+    "okuri": "ラッシュ",
+    "kana": "ラッシュ",
+    "meaning": "hora pico"
   }
 ]

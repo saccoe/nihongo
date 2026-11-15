@@ -9,8 +9,19 @@ const A_MAP: Record<string, string> = {
   'ぬ': 'な', 'ぶ': 'ば', 'む': 'ま', 'る': 'ら',
 };
 
-/** たり = た + り, igual para los tres grupos. */
-const withTari = (F: Forms): Forms => ({ ...F, tari: F.ta + 'り' });
+/** Forms built the same way for all three groups, from ます, て and た. */
+const withShared = (F: Forms): Forms => {
+  const stem = F.masu.slice(0, -2);
+  return {
+    ...F,
+    masen: stem + 'ません',
+    mashita: stem + 'ました',
+    masendeshita: stem + 'ませんでした',
+    teiru: F.te + 'いる',
+    tari: F.ta + 'り',
+    tai: stem + 'たい',
+  };
+};
 
 /** Conjuga un verbo (dado en kana + grupo) a todas las formas del curso. */
 export function conjugate(kana: string, group: Group): Forms {
@@ -26,14 +37,14 @@ export function conjugate(kana: string, group: Group): Forms {
       F.masu = b + 'きます'; F.nai = b + 'こない'; F.ta = b + 'きた';
       F.nakatta = b + 'こなかった'; F.te = b + 'きて'; F.nakereba = b + 'こなければ';
     }
-    return withTari(F);
+    return withShared(F);
   }
 
   if (group === 2) {
     const b = kana.slice(0, -1); // quito る
     F.masu = b + 'ます'; F.nai = b + 'ない'; F.ta = b + 'た';
     F.nakatta = b + 'なかった'; F.te = b + 'て'; F.nakereba = b + 'なければ';
-    return withTari(F);
+    return withShared(F);
   }
 
   // grupo 1 (godan)
@@ -57,7 +68,7 @@ export function conjugate(kana: string, group: Group): Forms {
   else if (last === 'す') { te = stem + 'して'; ta = stem + 'した'; }
   F.te = te; F.ta = ta;
 
-  return withTari(F);
+  return withShared(F);
 }
 
 export type AdjKind = 'adj_i' | 'adj_na';
@@ -76,16 +87,22 @@ export function conjugateAdj(kana: string, kind: AdjKind): AdjForms {
 export const FORM_LABELS: Record<FormKey, string> = {
   dict: 'Diccionario',
   masu: 'ます',
+  masen: 'ません',
+  mashita: 'ました',
+  masendeshita: 'ませんでした',
   nai: 'ない',
   ta: 'た (pasado)',
   nakatta: 'なかった',
   te: 'て',
+  teiru: 'ている',
   tari: 'たり',
+  tai: 'たい (querer)',
   nakereba: 'なければ (obligación)',
 };
 
 /** Respuestas aceptadas para un campo (nakereba admite variantes de obligación). */
 export function acceptedFor(key: FormKey, value: string): string[] {
+  if (key === 'teiru') return [value, value.replace(/いる$/, 'る')];
   if (key === 'nakereba') {
     return [value, value + 'ならない', value + 'なりません', value + 'いけない', value + 'いけません'];
   }

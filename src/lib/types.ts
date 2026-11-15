@@ -1,7 +1,8 @@
 export type Group = 1 | 2 | 3;
 
 export type FormKey =
-  | 'dict' | 'masu' | 'nai' | 'ta' | 'nakatta' | 'te' | 'tari' | 'nakereba';
+  | 'dict' | 'masu' | 'masen' | 'mashita' | 'masendeshita'
+  | 'nai' | 'ta' | 'nakatta' | 'te' | 'teiru' | 'tari' | 'tai' | 'nakereba';
 
 export type Forms = Record<FormKey, string>;
 

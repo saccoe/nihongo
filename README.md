@@ -18,7 +18,7 @@ src/
   data/kanji-words.json  ← palabras con esos kanji, en furigana: [新|しん][聞|ぶん]
   lib/conjugator.ts      ← reglas de conjugación (ます · ない · た · て · なければ…)
   lib/kanji.ts           ← arma los ejercicios de kanji y sus distractores
-  components/            QuizRunner · Quiz · KanjiQuiz · ConjugationCard · Reference…
+  components/            QuizRunner · Quiz · VerbDrill · KanjiQuiz · Reference…
   layouts/ · pages/ · styles/
 ```
 
