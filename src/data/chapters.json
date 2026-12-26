@@ -1,0 +1,235 @@
+[
+ {
+  "n": 1,
+  "title": "Ser/estar, tema, preguntas, pertenencia",
+  "points": [
+   "Orden de la oración",
+   "Ser/estar: です",
+   "Tema: は",
+   "Preguntas: か",
+   "Responder sí / no",
+   "Pertenencia: の",
+   "También / tampoco: も"
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Sistema こ・そ・あ・ど, opciones, そうですか",
+  "points": [
+   "こ・そ・あ・ど",
+   "¿Esto o aquello?",
+   "そうですか"
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Ubicación, nombres de entidades, prefijo de respeto",
+  "points": [
+   "Ubicación de lugares",
+   "Preguntar por empresas, escuelas, etc.",
+   "Prefijo de respeto お／ご（御）"
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Días, hora, から／まで, verbos ます, partícula に de tiempo",
+  "points": [
+   "Días de la semana: 〜ようび",
+   "La hora: 時・分",
+   "Desde / hasta: から・まで",
+   "Grupos de verbos (forma diccionario)",
+   "Tiempos de ます",
+   "Tiempo preciso: に"
+  ]
+ },
+ {
+  "n": 5,
+  "title": "へ, で de transporte, と, interrogativo＋も, fechas, よ",
+  "points": [
+   "Ir / volver / venir: へ",
+   "Medio de transporte: で",
+   "Con quién: と",
+   "Interrogativo + も",
+   "Meses y días del mes",
+   "Énfasis / info nueva: よ"
+  ]
+ },
+ {
+  "n": 6,
+  "title": "を, で de lugar, invitaciones ませんか／ましょう",
+  "points": [
+   "Objeto directo: を",
+   "Lugar de la acción: で",
+   "Invitar: 〜ませんか",
+   "Aceptar / rechazar",
+   "Invitación «fuerte»: 〜ましょう"
+  ]
+ },
+ {
+  "n": 7,
+  "title": "で de herramienta, cómo se dice, に／から de contraparte, うち・そと, もう／まだ",
+  "points": [
+   "Medio / herramienta: で",
+   "¿Cómo se dice en japonés?",
+   "Dar/recibir, enseñar/aprender, prestar/pedir prestado",
+   "うち・そと",
+   "Ya / todavía no: もう・まだ"
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Adjetivos い／な, とても／あまり, colores, どう／どんな, が・でも・そして",
+  "points": [
+   "Adjetivos い",
+   "Adjetivos な",
+   "Adjetivo + sustantivo",
+   "Muy / no muy",
+   "Colores",
+   "¿Cómo es? / ¿Qué tipo de?",
+   "Pero / además"
+  ]
+ },
+ {
+  "n": 9,
+  "title": "が de sujeto, すき／きらい, じょうず／へた, いる／ある, わかる, adverbios, どうして／から",
+  "points": [
+   "Sujeto: が",
+   "Gustos: すき・きらい",
+   "Habilidad: じょうず・へた",
+   "Haber / tener: いる・ある",
+   "Entender: わかる",
+   "Adverbios de grado y cantidad",
+   "¿Qué tipo de… te gusta?",
+   "¿Por qué? / porque: どうして・から"
+  ]
+ },
+ {
+  "n": 10,
+  "title": "に de existencia, posiciones, や〜など",
+  "points": [
+   "Dónde hay algo: に",
+   "Posiciones",
+   "Lista abierta: や〜など"
+  ]
+ },
+ {
+  "n": 11,
+  "title": "Contadores, frecuencia, cuánto tarda, だけ",
+  "points": [
+   "Contadores (じょすうし)",
+   "Frecuencia: 回",
+   "¿Cuánto tarda?",
+   "Solo: だけ"
+  ]
+ },
+ {
+  "n": 12,
+  "title": "Comparar: より, どちら／のほうが, いちばん",
+  "points": [
+   "Repaso: adjetivos en pasado",
+   "A es más… que B: より",
+   "¿Cuál de los dos?",
+   "Lo más: いちばん"
+  ]
+ },
+ {
+  "n": 13,
+  "title": "ほしい, 〜たい, V.ます＋に行く, に de destino",
+  "points": [
+   "Querer algo: ほしい",
+   "Querer hacer: 〜たい",
+   "Ir / venir / volver a hacer algo",
+   "Destino: に"
+  ]
+ },
+ {
+  "n": 14,
+  "title": "Forma て: 〜てください, 〜ています, 〜ましょうか",
+  "points": [
+   "Forma て",
+   "Pedir algo: 〜てください",
+   "Estar haciendo: 〜ています",
+   "Ofrecerse: 〜ましょうか"
+  ]
+ },
+ {
+  "n": 15,
+  "title": "〜てもいい, 〜てはいけない, 〜ています (estado y hábito)",
+  "points": [
+   "Permiso: 〜てもいいです",
+   "Prohibición: 〜てはいけません",
+   "Estado resultante: 〜ています",
+   "Hábitos y rutinas: 〜ています"
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Encadenar con て, adjetivos en て, 〜てから, tema は＋が, どうやって, のる／おりる",
+  "points": [
+   "Acciones en orden: V.て、V.て、V.",
+   "Varias características",
+   "Después de: 〜てから",
+   "Describir un tema: は + が",
+   "¿Cómo se hace?: どうやって",
+   "Subir / bajar de transporte"
+  ]
+ },
+ {
+  "n": 17,
+  "title": "Forma ない, 〜ないでください, obligación, 〜なくてもいい, objeto como tema, までに",
+  "points": [
+   "Forma ない (negativo informal)",
+   "Pedir que NO haga: 〜ないでください",
+   "Obligación",
+   "No hace falta: 〜なくてもいいです",
+   "Objeto como tema",
+   "Fecha límite: までに"
+  ]
+ },
+ {
+  "n": 18,
+  "title": "Nominalizar con こと: ことができる, しゅみ, まえに",
+  "points": [
+   "Verbo → sustantivo: こと",
+   "Poder hacer: ことができる",
+   "Pasatiempos: しゅみ",
+   "Antes de: まえに",
+   "Hace X tiempo: まえに"
+  ]
+ },
+ {
+  "n": 19,
+  "title": "Forma た, 〜たことがある, 〜たり〜たりする, なる",
+  "points": [
+   "Forma た (pasado informal)",
+   "Experiencias: 〜たことがある",
+   "Acciones sin orden: 〜たり〜たりする",
+   "Cambios: なる"
+  ]
+ },
+ {
+  "n": 20,
+  "title": "Habla informal (ふつうけい)",
+  "points": [
+   "Verbos",
+   "です y adjetivos",
+   "Partículas",
+   "Expresiones ya vistas, en informal",
+   "Pero / sí / no"
+  ]
+ },
+ {
+  "n": 21,
+  "title": "とおもう, といいます, citas, でしょう, あります de eventos, で de ocasión, でも, 〜ないと",
+  "points": [
+   "Opinar: とおもいます",
+   "Cómo se dice: といいます",
+   "Citar: といいました",
+   "Confirmar: でしょう？",
+   "Eventos: Lugar で 〜があります",
+   "Ocasión / ámbito: で",
+   "Sugerir sin especificar: でも",
+   "Tengo que (informal): 〜ないと"
+  ]
+ }
+]

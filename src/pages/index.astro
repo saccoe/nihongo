@@ -1,10 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Quiz from '../components/Quiz';
+import PathApp from '../components/PathApp';
 ---
 
-<Layout section="repaso" title="Repaso · 日本語 クイズ">
-  <div class="mx-auto w-full max-w-3xl">
-    <Quiz client:only="react" />
+<Layout section="camino" title="日本語 · みち">
+  <div class="mx-auto w-full max-w-2xl">
+    <PathApp client:only="react" base={import.meta.env.BASE_URL} />
   </div>
 </Layout>

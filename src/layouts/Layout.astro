@@ -2,12 +2,12 @@
 import '../styles/global.css';
 import Navbar from '../components/Navbar';
 
-type Section = 'repaso' | 'verbos' | 'kanji' | 'gram' | 'ref';
+type Section = 'camino' | 'verbos' | 'kanji' | 'gram' | 'ref';
 interface Props {
   title?: string;
   section: Section;
 }
-const { title = '日本語 クイズ', section } = Astro.props;
+const { title = '日本語 · みち', section } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -16,7 +16,7 @@ const base = import.meta.env.BASE_URL;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Repaso interactivo de japonés: gramática, vocabulario y conjugación de verbos." />
+    <meta name="description" content="Un camino para aprender japonés: gramática primero, en frases que sirven." />
     <link rel="icon" href={`${base.replace(/\/$/, '')}/favicon.svg`} />
     <title>{title}</title>
     <script is:inline>
@@ -37,7 +37,7 @@ const base = import.meta.env.BASE_URL;
       <Navbar client:load current={section} base={base} />
       <slot />
       <footer class="mt-1 text-center text-xs opacity-50">
-        頑張って！ · Hecho para tu examen
+        頑張って！
       </footer>
     </div>
   </body>

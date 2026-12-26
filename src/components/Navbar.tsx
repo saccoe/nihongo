@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
 
-type Section = 'repaso' | 'verbos' | 'kanji' | 'gram' | 'ref';
+type Section = 'camino' | 'verbos' | 'kanji' | 'gram' | 'ref';
 
 const NAV: { id: Section; label: string; path: string }[] = [
-  { id: 'repaso', label: 'Repaso', path: '' },
+  { id: 'camino', label: 'Camino', path: '' },
+  { id: 'gram', label: 'Resumen', path: 'gramatica' },
   { id: 'verbos', label: 'Verbos', path: 'verbos' },
   { id: 'kanji', label: 'Kanji', path: 'kanji' },
-  { id: 'gram', label: 'Gramática', path: 'gramatica' },
   { id: 'ref', label: 'Referencia', path: 'referencia' },
 ];
 
@@ -142,7 +142,7 @@ export default function Navbar({ current, base }: { current: Section; base: stri
               }}
             />
             <span className="eva-titlecard whitespace-nowrap text-base font-extrabold md:text-lg tracking-tight">
-              日本語 <span className="text-primary">クイズ</span>
+              日本語 <span className="text-primary">みち</span>
             </span>
           </a>
         </div>
@@ -199,11 +199,11 @@ export default function Navbar({ current, base }: { current: Section; base: stri
       {pending && (
         <div className="modal modal-open">
           <div className="modal-box">
-            <h3 className="text-lg font-bold">¿Salir del quiz?</h3>
-            <p className="py-3 opacity-80">Vas a perder el progreso de este repaso.</p>
+            <h3 className="text-lg font-bold">¿Salir de la lección?</h3>
+            <p className="py-3 opacity-80">Lo que ya respondiste queda guardado.</p>
             <div className="modal-action">
               <button className="btn btn-ghost" onClick={() => setPending(null)}>
-                Seguir en el quiz
+                Seguir
               </button>
               <button
                 className="btn btn-error"

@@ -1,0 +1,169 @@
+{
+  "units": [
+    {
+      "id": "g13a",
+      "lesson": 13,
+      "title": "Poder hacer algo",
+      "subtitle": "forma potencial",
+      "points": [
+        {
+          "title": "Forma potencial",
+          "formula": "G1: -u → -e + **る** · G2: る → **られる** · する → **できる** · くる → **こられる**",
+          "note": "Es lo mismo que ya decías con 〜ことができる, pero más corto y mucho más usado al hablar. El resultado se conjuga como un verbo del grupo 2. Lo que «se puede» suele llevar が en vez de を.",
+          "examples": [
+            { "jp": "[納豆|なっとう]が[食|た]べられますか。", "es": "¿Podés comer natto?" },
+            { "jp": "[月曜日|げつようび]は[早|はや]く[起|お]きられません。", "es": "Los lunes no me puedo levantar temprano." },
+            { "jp": "[一人|ひとり]で[来|こ]られる？", "es": "¿Podés venir solo?" }
+          ]
+        }
+      ],
+      "exercises": [
+        { "id": "g13a01", "type": "type", "topic": "potencial", "prompt": "Pasá a forma potencial", "cue": "[泳|およ]ぐ", "answers": ["およげる"], "exp": "Grupo 1: ぐ → げ + る." },
+        { "id": "g13a02", "type": "type", "topic": "potencial", "prompt": "Pasá a forma potencial", "cue": "[見|み]る", "answers": ["みられる", "みれる"], "exp": "Grupo 2: る → られる. Al hablar vas a escuchar みれる (sin ら), pero en un examen va みられる." },
+        { "id": "g13a03", "type": "mc", "topic": "potencial", "prompt": "Potencial de する", "options": ["できる", "せる", "しられる", "すれる"], "correct": 0, "exp": "Irregular: する → できる. Ya lo conocías." },
+        { "id": "g13a04", "type": "mc", "topic": "potencial", "prompt": "「[私|わたし]は [辛|から]い ものが ＿＿。」 (no puedo comer picante)", "options": ["[食|た]べられません", "[食|た]べません", "[食|た]べたくないです", "[食|た]べては いけません"], "correct": 0, "exp": "たべる → たべられる → negativo たべられません." },
+        { "id": "g13a05", "type": "build", "topic": "potencial", "prompt": "¿Podés leer este kanji?", "tiles": ["この", "[漢字|かんじ]が", "[読|よ]めます", "か"], "extra": ["[読|よ]みます"], "exp": "よむ → よめる. Lo que se puede leer va con が." },
+        { "id": "g13a06", "type": "type", "topic": "potencial", "prompt": "Pasá a forma potencial", "cue": "[待|ま]つ", "answers": ["まてる"], "exp": "Grupo 1: つ → て + る." },
+        { "id": "g13a07", "type": "type", "topic": "potencial", "prompt": "Pasá a forma potencial", "cue": "[来|く]る", "answers": ["こられる", "これる"], "exp": "Irregular: くる → こられる (ojo: こ, no く)." },
+        { "id": "g13a08", "type": "mc", "topic": "potencial", "prompt": "[帰|かえ]る (volver) es un grupo 1 disfrazado de grupo 2. ¿Su potencial?", "options": ["かえれる", "かえられる", "かえる", "かええる"], "correct": 0, "exp": "Grupo 1: る → れ + る = かえれる. かえられる sería de [変|か]える (cambiar)." },
+        { "id": "g13a09", "type": "build", "topic": "potencial", "prompt": "Ayer no pude dormir nada.", "tiles": ["[昨日|きのう]は", "[全然|ぜんぜん]", "[寝|ね]られません", "でした"], "extra": ["[寝|ね]ません"], "exp": "ねる → ねられる → pasado negativo ねられませんでした." },
+        { "id": "g13a10", "type": "mc", "topic": "potencial", "prompt": "「ここで しゃしんが ＿＿か。」 (¿se pueden sacar fotos acá?)", "options": ["[撮|と]れます", "[撮|と]られます", "[撮|と]ります", "[撮|と]てます"], "correct": 0, "exp": "とる es grupo 1: る → れ + る = とれる." }
+      ]
+    },
+    {
+      "id": "g13b",
+      "lesson": 13,
+      "title": "Dar varias razones",
+      "subtitle": "〜し、〜し",
+      "points": [
+        {
+          "title": "Razones en lista: 〜し",
+          "formula": "forma corta + **し**、forma corta + **し**、…",
+          "note": "Enumera razones y deja entender que hay más. Con sustantivos y adjetivos な en presente va だし. Una sola razón con し también vale: suena a «entre otras cosas».",
+          "examples": [
+            { "jp": "この[店|みせ]は[安|やす]いし、おいしいし、[毎日|まいにち][来|き]ます。", "es": "Este lugar es barato, es rico… vengo todos los días." },
+            { "jp": "[今日|きょう]は[雨|あめ]だし、[寒|さむ]いし、[出|で]かけたくない。", "es": "Hoy llueve, hace frío… no quiero salir." },
+            { "jp": "お[金|かね]もないし、[時間|じかん]もないし…。", "es": "No tengo plata, ni tiempo, ni…" }
+          ]
+        }
+      ],
+      "exercises": [
+        { "id": "g13b01", "type": "mc", "topic": "〜し", "prompt": "「あの レストランは ＿＿、サービスも いいです。」", "options": ["おいしいし", "おいしいだし", "おいしくし", "おいしし"], "correct": 0, "exp": "Adjetivo い en forma corta + し. Sin だ." },
+        { "id": "g13b02", "type": "mc", "topic": "〜し", "prompt": "「[今日|きょう]は [日曜日|にちようび]＿＿、[天気|てんき]も いいし、[出|で]かけましょう。」", "options": ["だし", "し", "なし", "でし"], "correct": 0, "exp": "Sustantivo en presente: だ + し." },
+        { "id": "g13b03", "type": "build", "topic": "〜し", "prompt": "Es barato y queda cerca, así que siempre compro acá.", "tiles": ["[安|やす]いし", "[近|ちか]いし", "いつも", "ここで", "[買|か]います"], "alts": [["[近|ちか]いし", "[安|やす]いし", "いつも", "ここで", "[買|か]います"], ["[安|やす]いし", "[近|ちか]いし", "ここで", "いつも", "[買|か]います"], ["[近|ちか]いし", "[安|やす]いし", "ここで", "いつも", "[買|か]います"]], "exp": "Las razones primero, cada una con し; la conclusión al final." },
+        { "id": "g13b04", "type": "mc", "topic": "〜し", "prompt": "「[彼|かれ]は [親切|しんせつ]＿＿、おもしろいし、[人気|にんき]が あります。」", "options": ["だし", "し", "なし", "くて"], "correct": 0, "exp": "Adjetivo な en presente: だ + し." },
+        { "id": "g13b05", "type": "mc", "topic": "〜し", "prompt": "「きのうは たくさん ＿＿し、よく [寝|ね]られました。」 (caminé mucho)", "options": ["[歩|ある]いた", "[歩|ある]いて", "[歩|ある]く", "[歩|ある]き"], "correct": 0, "exp": "Forma corta en pasado: あるいた + し." },
+        { "id": "g13b06", "type": "mc", "topic": "〜し", "prompt": "「この アパートは [駅|えき]に [近|ちか]いし、[広|ひろ]いし…。」 ¿Qué está haciendo quien habla?", "options": ["Acumula razones (para algo que no llegó a decir)", "Cuenta las cosas en orden", "Dice que es cerca pero chico", "Duda entre dos opciones"], "correct": 0, "exp": "〜し、〜し… lista razones; la conclusión (me gusta, lo alquilo) queda en el aire." },
+        { "id": "g13b07", "type": "mc", "topic": "〜し", "prompt": "「[漢字|かんじ]も ＿＿し、[文法|ぶんぽう]も わからないし、テストが [心配|しんぱい]です。」", "options": ["[読|よ]めない", "[読|よ]めなく", "[読|よ]めないだ", "[読|よ]めませんだ"], "correct": 0, "exp": "Potencial en negativo corto: よめない + し." },
+        { "id": "g13b08", "type": "build", "topic": "〜し", "prompt": "No tengo plata ni tiempo, así que no viajo.", "tiles": ["お[金|かね]も", "ないし", "[時間|じかん]も", "ないし", "[旅行|りょこう]しません"], "alts": [["[時間|じかん]も", "ないし", "お[金|かね]も", "ないし", "[旅行|りょこう]しません"]], "exp": "〜も ないし、〜も ないし: «ni… ni…»." }
+      ]
+    },
+    {
+      "id": "g13c",
+      "lesson": 13,
+      "title": "Tiene pinta de…",
+      "subtitle": "〜そうです",
+      "points": [
+        {
+          "title": "Impresión a simple vista: 〜そう",
+          "formula": "adj い: sin い + **そう** · adj な: + **そう** · いい → **よさそう** · negativo: 〜**なさそう**",
+          "note": "Lo que te parece por lo que ves, sin haberlo comprobado. El resultado funciona como adjetivo な: おいしそうなケーキ.",
+          "examples": [
+            { "jp": "このラーメン、おいしそう！", "es": "¡Qué pinta tiene este ramen!" },
+            { "jp": "[先生|せんせい]は[今日|きょう][忙|いそが]しそうです。", "es": "El profe hoy parece ocupado." },
+            { "jp": "[高|たか]そうな[時計|とけい]ですね。", "es": "Qué reloj con pinta de caro." },
+            { "jp": "この[映画|えいが]はおもしろくなさそう。", "es": "Esta peli no parece divertida." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "id": "g13c01", "type": "type", "topic": "〜そう", "prompt": "«Parece…»: pasalo a 〜そう", "cue": "おいしい", "answers": ["おいしそう"], "exp": "Adjetivo い: quitás la い y sumás そう." },
+        { "id": "g13c02", "type": "type", "topic": "〜そう", "prompt": "«Parece…»: pasalo a 〜そう", "cue": "[元気|げんき]", "answers": ["げんきそう"], "exp": "Adjetivo な: directo + そう." },
+        { "id": "g13c03", "type": "mc", "topic": "〜そう", "prompt": "「その かばんは ＿＿ですね。」 (parece pesado)", "options": ["[重|おも]そう", "[重|おも]いそう", "[重|おも]くそう", "[重|おも]だそう"], "correct": 0, "exp": "おもい → おも + そう." },
+        { "id": "g13c04", "type": "type", "topic": "〜そう", "prompt": "«Parece…»: pasalo a 〜そう", "cue": "いい", "answers": ["よさそう"], "exp": "Irregular: いい → よさそう." },
+        { "id": "g13c05", "type": "mc", "topic": "〜そう", "prompt": "「＿＿ ケーキを [買|か]いました。」 (una torta con buena pinta)", "options": ["おいしそうな", "おいしそうの", "おいしそう", "おいしそうに"], "correct": 0, "exp": "〜そう se comporta como adjetivo な: delante de un sustantivo lleva な." },
+        { "id": "g13c06", "type": "mc", "topic": "〜そう", "prompt": "Vas por la calle y un perro te mira con cara de pocos amigos. ¿Qué decís?", "options": ["こわそう！", "こわいそうです。", "こわかった！", "こわくて。"], "correct": 0, "exp": "こわい → こわそう: «parece que da miedo». こわいそうです (con la い) es otra cosa: «dicen que da miedo». Eso viene más adelante." },
+        { "id": "g13c07", "type": "type", "topic": "〜そう", "prompt": "«No parece…»: pasalo a 〜そう", "cue": "[難|むずか]しくない", "answers": ["むずかしくなさそう"], "exp": "Negativo: ない → なさ + そう." },
+        { "id": "g13c08", "type": "build", "topic": "〜そう", "prompt": "Ese examen no parece fácil.", "tiles": ["その", "テストは", "[簡単|かんたん]じゃ", "なさそう", "です"], "extra": ["ないそう"], "exp": "かんたんじゃない → かんたんじゃなさそう." },
+        { "id": "g13c09", "type": "mc", "topic": "〜そう", "prompt": "「[田中|たなか]さんは ＿＿ですね。[何|なに]か あったんですか。」 (se la ve triste)", "options": ["かなしそう", "かなしいそう", "かなしさそう", "かなしくそう"], "correct": 0, "exp": "かなしい → かなし + そう. El さ extra es sólo para いい (よさそう) y ない (なさそう)." }
+      ]
+    },
+    {
+      "id": "g13d",
+      "lesson": 13,
+      "title": "Probar a ver qué pasa",
+      "subtitle": "〜てみる",
+      "points": [
+        {
+          "title": "Probar: 〜てみる",
+          "formula": "forma て + **みる**",
+          "note": "Hacer algo para ver qué tal resulta. みる se conjuga como siempre (みます, みたい, みて) y acá se escribe en hiragana.",
+          "examples": [
+            { "jp": "[納豆|なっとう]を[食|た]べてみました。", "es": "Probé natto." },
+            { "jp": "この[本|ほん]、[読|よ]んでみて。", "es": "Leé este libro, a ver qué te parece." },
+            { "jp": "[一度|いちど][着物|きもの]を[着|き]てみたいです。", "es": "Alguna vez quiero probarme un kimono." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "id": "g13d01", "type": "type", "topic": "〜てみる", "prompt": "«Probar a…»: forma て + みる", "cue": "[食|た]べる", "answers": ["たべてみる"], "exp": "たべて + みる." },
+        { "id": "g13d02", "type": "type", "topic": "〜てみる", "prompt": "«Probar a…»: forma て + みる", "cue": "[聞|き]く", "answers": ["きいてみる"], "exp": "きく → きいて + みる." },
+        { "id": "g13d03", "type": "mc", "topic": "〜てみる", "prompt": "「この くつ、＿＿ても いいですか。」 (¿me los puedo probar?)", "options": ["はいてみ", "はいてみる", "はいてみて", "はきみ"], "correct": 0, "exp": "はいてみる → forma て: はいてみて + も いいですか." },
+        { "id": "g13d04", "type": "build", "topic": "〜てみる", "prompt": "Ayer probé hacer sushi.", "tiles": ["[昨日|きのう]", "すしを", "[作|つく]って", "みました"], "extra": ["[作|つく]り"], "exp": "つくる → つくって + みました." },
+        { "id": "g13d05", "type": "type", "topic": "〜てみる", "prompt": "«Probar a…»: forma て + みる", "cue": "[行|い]く", "answers": ["いってみる"], "exp": "いく es la excepción de siempre: いって." },
+        { "id": "g13d06", "type": "mc", "topic": "〜てみる", "prompt": "「[日本|にほん]で [温泉|おんせん]に ＿＿です。」 (quiero probar meterme)", "options": ["[入|はい]ってみたい", "[入|はい]ってみて", "[入|はい]りみたい", "[入|はい]ってみている"], "correct": 0, "exp": "はいってみる → raíz み + たい." },
+        { "id": "g13d07", "type": "mc", "topic": "〜てみる", "prompt": "「この セーターを [着|き]てみます。」 ¿Qué matiz tiene?", "options": ["Me lo pongo a ver cómo queda", "Me lo estoy poniendo", "Ya me lo puse", "Me lo tengo que poner"], "correct": 0, "exp": "〜てみる = hacer algo para ver el resultado." },
+        { "id": "g13d08", "type": "build", "topic": "〜てみる", "prompt": "No entiendo, así que le voy a preguntar al profe.", "tiles": ["わからないから", "[先生|せんせい]に", "[聞|き]いて", "みます"], "extra": ["[聞|き]きて"], "exp": "きく → きいて + みます: pregunto, a ver qué me dice." }
+      ]
+    },
+    {
+      "id": "g13e",
+      "lesson": 13,
+      "title": "Eso sí · cada cuánto",
+      "subtitle": "なら · 一週間に三回",
+      "points": [
+        {
+          "title": "Contraste: なら",
+          "formula": "sustantivo + **なら**",
+          "note": "«Si es X, entonces sí»: lo que decís vale para X, y se entiende que para lo demás no.",
+          "examples": [
+            { "jp": "A: [料理|りょうり]ができますか。 B: カレーなら[作|つく]れます。", "es": "—¿Sabés cocinar? —Curry sí." },
+            { "jp": "[日曜日|にちようび]なら[行|い]けます。", "es": "Si es el domingo, puedo ir." },
+            { "jp": "コーヒーは[飲|の]みませんが、[紅茶|こうちゃ]なら[飲|の]みます。", "es": "Café no tomo, pero té sí." }
+          ]
+        },
+        {
+          "title": "Frecuencia: período に cantidad",
+          "formula": "período + **に** + cantidad",
+          "note": "Primero el período, después cuántas veces o cuánto tiempo.",
+          "examples": [
+            { "jp": "[一週間|いっしゅうかん]に[三回|さんかい]ジムに[行|い]きます。", "es": "Voy al gimnasio tres veces por semana." },
+            { "jp": "[一日|いちにち]に[八時間|はちじかん][寝|ね]ます。", "es": "Duermo ocho horas por día." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "id": "g13e01", "type": "mc", "topic": "なら", "prompt": "「A: スポーツを しますか。 B: テニス＿＿ できます。」", "options": ["なら", "に", "へ", "で"], "correct": 0, "exp": "テニスなら: «tenis sí» (otros deportes, mejor no preguntar)." },
+        { "id": "g13e02", "type": "build", "topic": "なら", "prompt": "Carne no puedo comer, pero pescado sí.", "tiles": ["[肉|にく]は", "[食|た]べられませんが", "[魚|さかな]なら", "[食|た]べられます"], "extra": ["[魚|さかな]を"], "exp": "なら marca lo que sí, en contraste con lo anterior." },
+        { "id": "g13e03", "type": "mc", "topic": "frecuencia", "prompt": "「[一日|いちにち]＿＿ [三回|さんかい] [歯|は]を みがきます。」", "options": ["に", "で", "を", "は"], "correct": 0, "exp": "Período + に + cantidad." },
+        { "id": "g13e04", "type": "build", "topic": "frecuencia", "prompt": "Voy al gimnasio tres veces por semana.", "tiles": ["[一週間|いっしゅうかん]に", "[三回|さんかい]", "ジムに", "[行|い]きます"], "alts": [["ジムに", "[一週間|いっしゅうかん]に", "[三回|さんかい]", "[行|い]きます"]], "exp": "いっしゅうかんに さんかい: el período va primero." },
+        { "id": "g13e05", "type": "mc", "topic": "なら", "prompt": "「[土曜日|どようび]は [忙|いそが]しいですが、[日曜日|にちようび]＿＿ [会|あ]えます。」", "options": ["なら", "を", "へ", "と"], "correct": 0, "exp": "El sábado no, pero «si es el domingo» sí." },
+        { "id": "g13e06", "type": "type", "topic": "frecuencia", "prompt": "«Una vez por mes», en hiragana", "answers": ["いっかげつにいっかい", "ひとつきにいっかい"], "exp": "[一か月|いっかげつ]に[一回|いっかい]." },
+        { "id": "g13e07", "type": "mc", "topic": "なら", "prompt": "「A: [日本語|にほんご]の [新聞|しんぶん]が [読|よ]めますか。 B: いいえ。でも、まんが＿＿ [読|よ]めます。」", "options": ["なら", "しか", "に", "へ"], "correct": 0, "exp": "まんがなら: «manga sí». しか necesitaría un verbo en negativo." },
+        { "id": "g13e08", "type": "mc", "topic": "frecuencia", "prompt": "¿Cuál dice «duermo unas siete horas por día»?", "options": ["[一日|いちにち]に [七時間|しちじかん]ぐらい [寝|ね]ます。", "[七時間|しちじかん]に [一日|いちにち]ぐらい [寝|ね]ます。", "[一日|いちにち]を [七時間|しちじかん]ぐらい [寝|ね]ます。", "[一日|いちにち]で [七時間|しちじかん]に [寝|ね]ます。"], "correct": 0, "exp": "Período (いちにち) + に + cantidad (しちじかん)." }
+      ]
+    }
+  ],
+  "upcoming": [
+    { "lesson": 14, "topics": "ほしい · かもしれません · あげる／くれる／もらう · たらどうですか · número + も／しか" },
+    { "lesson": 15, "topics": "forma volitiva · 〜ようとおもっています · 〜ておく · oraciones que describen sustantivos" },
+    { "lesson": 16, "topics": "〜てあげる／くれる／もらう · 〜ていただけませんか · 〜といい · 〜とき · 〜てすみませんでした" },
+    { "lesson": 17, "topics": "〜そうです (dicen que) · 〜って · 〜たら · 〜なくてもいい · 〜みたいです · 〜まえに／〜てから" },
+    { "lesson": 18, "topics": "verbos transitivos e intransitivos · 〜てしまう · 〜と · 〜ながら · 〜ばよかった" },
+    { "lesson": 19, "topics": "verbos honoríficos · consejos con respeto · 〜てくれてありがとう · 〜てよかった · 〜はずです" },
+    { "lesson": 20, "topics": "lenguaje humilde · 〜ないで · preguntas dentro de una oración · 〜という · 〜やすい／にくい" },
+    { "lesson": 21, "topics": "voz pasiva · 〜てある · 〜あいだに · adjetivo + する · 〜てほしい" },
+    { "lesson": 22, "topics": "causativo · 〜なさい · 〜ば · 〜のに · 〜のような／のように" },
+    { "lesson": 23, "topics": "causativo-pasivo · 〜ても · 〜ことにする · 〜まで · 〜かた" }
+  ]
+}

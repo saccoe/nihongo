@@ -28,7 +28,7 @@ export interface Item {
 
 /** One question row. `skill` = pedagogical axis; `type` = how it's rendered and graded. */
 export type Skill = 'grammar' | 'vocab' | 'conjugation' | 'kanji';
-export type ExerciseType = 'mc' | 'type' | 'conjugate';
+export type ExerciseType = 'mc' | 'type' | 'conjugate' | 'build';
 export interface Exercise {
   id: string;
   skill: Skill;
@@ -41,6 +41,9 @@ export interface Exercise {
   options?: string[];    // type=mc
   correct?: number;      // type=mc
   answers?: string[];    // type=type
+  tiles?: string[];      // type=build: the sentence, split into tiles, in order
+  extra?: string[];      // type=build: distractor tiles
+  alts?: string[][];     // type=build: other accepted orders
   itemId?: string;       // → Item.id (conjugate / vocab)
   params?: Record<string, unknown>; // conjugate config (what to ask / mode)
 }
@@ -79,4 +82,28 @@ export interface KanjiWord {
   kind: WordKind;
   meaning: string;
   alt?: string[];
+}
+
+/* ---------- The path ---------- */
+
+/** One grammar point: shown before a lesson and in the summary. `formula` marks the
+ *  key part with **…**; `jp` uses the [漢字|よみ] furigana markup. */
+export interface GrammarPoint {
+  title: string;
+  formula?: string;
+  note?: string;
+  examples: { jp: string; es: string }[];
+}
+
+/** A stop on the path. `points` are taught first; `summaryHref` links to the
+ *  written summary instead (course chapters). */
+export interface Unit {
+  id: string;
+  section: 'course' | 'genki2';
+  badge: string;
+  title: string;
+  subtitle?: string;
+  points?: GrammarPoint[];
+  summaryAnchor?: string;
+  exercises: Exercise[];
 }

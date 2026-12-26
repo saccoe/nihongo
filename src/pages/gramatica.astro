@@ -1,15 +1,30 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import genki2 from '../data/genki2.json';
+
+// Same markup the lessons use: [漢字|よみ] → ruby, **key** → bold.
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const ruby = (t: string) =>
+  esc(t).replace(/\[([^|\]]+)\|([^\]]+)\]/g, '<ruby>$1<rt>$2</rt></ruby>');
+const formula = (t: string) => ruby(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 ---
 
-<Layout section="gram" title="Gramática · 日本語 クイズ">
+<Layout section="gram" title="Gramática · 日本語 · みち">
   <div class="gram mx-auto w-full max-w-3xl">
     <header class="top">
-      <h1 class="eva-titlecard">Gramática <span>Nankai</span> · Capítulos 1–21</h1>
+      <h1 class="eva-titlecard">Todo lo <span>aprendido</span></h1>
       <p>
         Resumen de los puntos gramaticales de cada capítulo (fórmula, regla breve y ejemplos) y el
-        vocabulario de cada lección al final.
+        vocabulario de cada lección al final. Capítulos 1–21 del curso y, después, Genki II.
       </p>
+      <input
+        id="gram-q"
+        type="search"
+        class="input input-bordered mt-3 w-full"
+        placeholder="Buscar: てみる, permiso, なら…"
+        autocomplete="off"
+      />
+      <p id="gram-none" class="mt-2" hidden>Nada con eso.</p>
     </header>
 
 <nav class="toc" aria-label="Capítulos">
@@ -17,6 +32,8 @@ import Layout from '../layouts/Layout.astro';
   <a href="#c1">1</a><a href="#c2">2</a><a href="#c3">3</a><a href="#c4">4</a><a href="#c5">5</a><a href="#c6">6</a><a href="#c7">7</a>
   <a href="#c8">8</a><a href="#c9">9</a><a href="#c10">10</a><a href="#c11">11</a><a href="#c12">12</a><a href="#c13">13</a><a href="#c14">14</a>
   <a href="#c15">15</a><a href="#c16">16</a><a href="#c17">17</a><a href="#c18">18</a><a href="#c19">19</a><a href="#c20">20</a><a href="#c21">21</a>
+  <span class="lbl" style="margin-left:8px">Genki II</span>
+  {genki2.units.map((u) => <a href={`#${u.id}`} class="jp">{u.subtitle.split(' · ')[0]}</a>)}
 </nav>
 
 <!-- 1 -->
@@ -634,6 +651,27 @@ import Layout from '../layouts/Layout.astro';
 <div class="voc"><h3 class="vh">Vocabulario <span>22</span></h3><div class="vg"><h4>Verbos</h4><ul><li><span class="jp">おもう</span><span class="es">pensar, creer</span></li><li><span class="jp">いう</span><span class="es">decir</span></li><li><span class="jp">かつ</span><span class="es">ganar</span></li><li><span class="jp">まける</span><span class="es">perder</span></li><li><span class="jp">たりる</span><span class="es">alcanzar, ser suficiente</span></li></ul></div><div class="vg"><h4>Adjetivos</h4><ul><li><span class="jp">ふべん</span><span class="es">incómodo</span></li><li><span class="jp">むだ</span><span class="es">inútil, desperdicio</span></li><li><span class="jp">おなじ</span><span class="es">igual</span></li></ul></div><div class="vg"><h4>Expresiones</h4><ul><li><span class="jp">やくにたつ</span><span class="es">ser útil</span></li></ul></div><div class="vg"><h4>Sustantivos</h4><ul><li><span class="jp">しゅしょう</span><span class="es">primer ministro</span></li><li><span class="jp">だいとうりょう</span><span class="es">presidente</span></li><li><span class="jp">ニュース</span><span class="es">noticias</span></li><li><span class="jp">しあい</span><span class="es">partido</span></li><li><span class="jp">スピーチ</span><span class="es">discurso</span></li><li><span class="jp">せいじ</span><span class="es">política</span></li><li><span class="jp">せいじか</span><span class="es">político</span></li><li><span class="jp">アルバイト</span><span class="es">trabajo de medio tiempo</span></li><li><span class="jp">デザイン</span><span class="es">diseño</span></li><li><span class="jp">いけん</span><span class="es">opinión</span></li><li><span class="jp">はなし</span><span class="es">charla, historia</span></li><li><span class="jp">こうつう</span><span class="es">tránsito, transporte</span></li><li><span class="jp">ラッシュ</span><span class="es">hora pico</span></li></ul></div></div>
 </section>
 
+    {genki2.units.map((u) => (
+      <section class="cap" id={u.id}>
+        <div class="caphead">
+          <div class="n">{u.lesson}<small>G</small></div>
+          <h2>{u.title} <span class="jp" style="opacity:.6">· {u.subtitle}</span></h2>
+        </div>
+        {u.points.map((p) => (
+          <div class="pt">
+            <h3 set:html={ruby(p.title)} />
+            {p.formula && <div class="f jp" set:html={formula(p.formula)} />}
+            {p.note && <p set:html={ruby(p.note)} />}
+            <ul class="ex">
+              {p.examples.map((e) => (
+                <li><span class="jp" set:html={ruby(e.jp)} /><span class="es">{e.es}</span></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    ))}
+
     <footer>
       Fuente: slides «Capítulo 1–21», Nankai – Clases de japonés. Algunos ejemplos tenían la
       partícula en blanco en el slide; acá están completados. Vocabulario: PDFs de vocabulario por
@@ -641,6 +679,33 @@ import Layout from '../layouts/Layout.astro';
     </footer>
   </div>
 </Layout>
+
+<script>
+  // Filter grammar points by text; chapters with no match disappear.
+  const q = document.getElementById('gram-q') as HTMLInputElement | null;
+  const none = document.getElementById('gram-none');
+  q?.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    let any = false;
+    document.querySelectorAll<HTMLElement>('.gram section.cap').forEach((cap) => {
+      const head = cap.querySelector('.caphead')?.textContent?.toLowerCase() ?? '';
+      const whole = !term || head.includes(term);
+      let hit = false;
+      cap.querySelectorAll<HTMLElement>('.pt, .voc').forEach((pt) => {
+        // Ignore furigana so 読める matches even with readings on top.
+        const clone = pt.cloneNode(true) as HTMLElement;
+        clone.querySelectorAll('rt').forEach((rt) => rt.remove());
+        const text = (clone.textContent + ' ' + pt.textContent).toLowerCase();
+        const show = whole || text.includes(term);
+        pt.hidden = !show;
+        hit ||= show;
+      });
+      cap.hidden = !hit;
+      any ||= hit;
+    });
+    if (none) none.hidden = any;
+  });
+</script>
 
 <style is:global>
   /* Global on purpose: scoped styles would stamp a data attribute on every one of the
